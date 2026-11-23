@@ -1,11 +1,29 @@
 #EXTM3U
 #EXTINF:-1 group-title="⭐ANS Demo⭐" tvg-logo="https://raw.githubusercontent.com/anssoftwaresolutions/media/main/INSTANTSTREAM%20ANS%20Demo.png",⭐ANS Demo⭐
 https://raw.githubusercontent.com/anssoftwaresolutions/media/main/INSTANTSTREAM%20ANS%20Demo.mp4
+#EXTINF:-1 tvg-id="" tvg-name="USA Willow Extra" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRS1KOa5Etrq8YBSpdqpSXxdsUzZtnI0JGOQ&usqp=CAU" group-title="CRICKET 🌎",USA Willow Extra
+http://kytv.xyz:80/brendan1/brendan1/1116401.ts
+#EXTINF:-1 tvg-id="" tvg-name="IN: ASTRO CRICKET" tvg-logo="http://kytv.xyz:80/images/289857d31848260cb580cf67159fe69d.png" group-title="CRICKET 🌎",IN: ASTRO CRICKET
+http://kytv.xyz:80/brendan1/brendan1/1116403.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA WILLOW CRICKET HD" tvg-logo="http://kytv.xyz:80/images/05b10783d90a268fd2cb795546360871.png" group-title="CRICKET 🌎",USA WILLOW CRICKET HD
+http://kytv.xyz:80/brendan1/brendan1/1116407.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA WILLOW XTRA HD" tvg-logo="http://185.193.88.130:80/images/5d419ab7116451d720a13c7580b9f953.png" group-title="CRICKET 🌎",USA WILLOW XTRA HD
+http://kytv.xyz:80/brendan1/brendan1/1116408.ts
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 1" tvg-logo="http://185.193.88.130:80/images/5ee20f8780c611bf3086cd9259a9c1d5.png" group-title="CRICKET 🌎",Star Sports 1
+http://kytv.xyz:80/brendan1/brendan1/2210034.ts
+#EXTINF:-1 tvg-id="" tvg-name="SONY SIX" tvg-logo="http://kytv.xyz:80/images/550c881fa0a7a2ce6bd6aec3d585e645.png" group-title="CRICKET 🌎",SONY SIX
+http://kytv.xyz:80/brendan1/brendan1/2210035.ts
+#EXTINF:-1 tvg-id="FOXSports1.ph" tvg-name="AU Fox Sports 501" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/1920px-FOX_Sports_logo.svg.png" group-title="CRICKET 🌎",AU Fox Sports 501
+http://kytv.xyz:80/brendan1/brendan1/189787.ts
+#EXTINF:-1 tvg-id="" tvg-name="StarzPlay Criclife 1" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/criclife/CRICLIVE1Y2021M/CRICLIVE1Y2021M-title-logo-en.png" group-title="CRICKET 🌎",StarzPlay Criclife 1
+http://kytv.xyz:80/brendan1/brendan1/2757087.ts
+#EXTINF:-1 tvg-id="" tvg-name="Sky SPORTS CRICKET" tvg-logo="http://kytv.xyz:80/images/6167c809bd7a49de6e84d1e53c6ae4ea.png" group-title="CRICKET 🌎",Sky SPORTS CRICKET
+http://kytv.xyz:80/brendan1/brendan1/2210032.ts
 #EXTINF:-1 group-title="🇹🇹TRINIDAD🇹🇹"tvg-id="CNC3.tt" tvg-logo="https://static.epg.best/tt/CNCTV3.tt.png",CNC3
 https://131.72.76.184/ttorigin03/live/smil:n_CNC3.smil/chunklist_b2000000_slen.m3u8
 #EXTINF:-1 group-title="🇮🇳BOLLYWOOD🇮🇳" tvg-id="ieTV Channel 1 - ieTV.tt" tvg-logo="https://i.pinimg.com/originals/c6/13/81/c6138176971c6df4c6b6c880b3ba757a.jpg",IETV
 https://131.72.76.184/ttorigin03/live/smil:IETV.smil/chunklist_b2000000.m3u8
-#EXTINF:-1 group-title="🇮🇳BOLLYWOOD🇮🇳" tvg-id="shemaroomarathibana.in" tvg-logo="https://i.ibb.co/KjjqnRH/Picsart-23-06-30-21-35-20-283.png",Shemaroo Bollywood
+#EXTINF:-1 group-title="🇮🇳BOLLYWOOD🇮🇳" tvg-id="shemaroomarathibana.in" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b9/Shemaroo_Entertainment_Logo.png",Shemaroo Bollywood
 https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇺🇸USA🇺🇸" tvg-id="" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c94e3220-9a45-42e9-8bdb-01fc43e0f27c/white_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png",Action Hollywood Movies
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
